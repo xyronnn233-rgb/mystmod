@@ -1,0 +1,2 @@
+{ "required": true, "package": "myst.mixin", "compatibilityLevel": "JAVA_21",
+  "client": ["BossAccessor"], "injectors": { "defaultRequire": 1 } }

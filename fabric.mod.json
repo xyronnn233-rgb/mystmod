@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "mystmod",
+  "version": "1.0.0",
+  "name": "Myst Homes",
+  "environment": "client",
+  "entrypoints": { "client": ["myst.MystMod"] },
+  "mixins": ["mystmod.mixins.json"],
+  "depends": { "minecraft": "1.21.11", "fabric-api": "*" }
+}
